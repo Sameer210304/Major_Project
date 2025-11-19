@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+customtkinter
+pillow
+reportlab
+matplotlib
+numpy==1.26.4
